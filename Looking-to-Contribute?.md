@@ -4,7 +4,7 @@ What is required for a mod to become compatible?
 Add a `loadAfter` rule in the About.xml.  
 
 2)
-Add mod `packageID` to the resource whitelist for any applicable resources.  
+Add mod `packageID` to the DUR resource whitelist for any applicable resources.  
 
 3)
 Create a new Operation.  
