@@ -1,5 +1,5 @@
 Consider this a dictionary. In order to best utilize this, search for a mod name using CTRL+F(or other search function based on your OS).  
-Modded textures are applied from left to right in supported mods, with the right-most mod applying their texture for the item.  
+Modded textures are applied from left to right in supported mods, with the right-most relevant mod applying their texture for the item.  
 An example template of each file documentation is setup below.  
   
     Resource_Type
