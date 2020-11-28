@@ -5,8 +5,9 @@ This mod will remove defNames from supported mods. What does this mean for a use
 * Use with caution on old saves
 
 ## Mod Configs Reset
+Some mods may require their settings(mod configs) to be reset.  
 Config folder location: `%appdata%\..\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Config`  
-Some mods may require their settings(mod configs) to be reset. Known mods are listed here:  
+Known mods are listed here:  
 | **Mod** | **Type of Reset** | **Steps Required** |
 | :-------------: | :-------------: | :-------------: |
 | ------------- | ------------- | ------------- |
