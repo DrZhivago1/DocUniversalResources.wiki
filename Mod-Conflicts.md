@@ -6,7 +6,12 @@ This mod will remove defNames from supported mods. What does this mean for a use
 _Should be safe to add_
 
 # Known Issues
-* Some mods may require their settings(mod configs) to be reset.
-Mods known:
-[Deep Scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=2088979675) configs will reset in on-going games
-[Quarry](https://steamcommunity.com/sharedfiles/filedetails/?id=2007576583) configs require manual reset/deletion.
+
+## Mod Configs Reset
+Config folder location: `%appdata%\..\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Config`
+Some mods may require their settings(mod configs) to be reset. Known mods are listed here:  
+| **Mod** | **Type of Reset** | **Steps Required** |
+| :-------------: | :-------------: | :-------------: |
+| ------------- | ------------- | ------------- |
+| [Deep Scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=2088979675) | Automatic | Redo Mod Settings In-Game |
+| [Quarry](https://steamcommunity.com/sharedfiles/filedetails/?id=2007576583) | Manual | Delete File in Folder |
