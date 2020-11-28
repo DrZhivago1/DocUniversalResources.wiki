@@ -8,7 +8,7 @@ _Should be safe to add_
 # Known Issues
 
 ### Mod Configs Reset
-Config folder location: `%appdata%\..\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Config`
+Config folder location: `%appdata%\..\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Config`  
 Some mods may require their settings(mod configs) to be reset. Known mods are listed here:  
 | **Mod** | **Type of Reset** | **Steps Required** |
 | :-------------: | :-------------: | :-------------: |
