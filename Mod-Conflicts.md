@@ -14,4 +14,4 @@ Some mods may require their settings(mod configs) to be reset. Known mods are li
 | :-------------: | :-------------: | :-------------: |
 | ------------- | ------------- | ------------- |
 | [Deep Scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=2088979675) | Automatic | Redo Mod Settings In-Game |
-| [Quarry](https://steamcommunity.com/sharedfiles/filedetails/?id=2007576583) | Manual | Delete File in Folder |
+| [Quarry](https://steamcommunity.com/sharedfiles/filedetails/?id=2007576583) | Manual | Delete File in Folder, Redo Mod Settings In-Game |
