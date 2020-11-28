@@ -9,6 +9,6 @@ Some mods may require their settings(mod configs) to be reset.
 Config folder location: `%appdata%\..\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Config`  
 Known mods are listed here:  
 | **Mod** | **Type of Reset** | **Steps Required** |
-| :-------------: | :-------------: | :-------------: |
+| :------------- | :-------------: | :-------------: |
 | [Deep Scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=2088979675) | Automatic | Redo Mod Settings In-Game |
 | [Quarry](https://steamcommunity.com/sharedfiles/filedetails/?id=2007576583) | Manual | Delete File in Folder, Redo Mod Settings In-Game |
