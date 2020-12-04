@@ -3,6 +3,7 @@ This mod will remove defNames from supported mods. What does this mean for a use
 
 * Make a backup save 
 * Use with caution on old saves
+* Load last
 
 ## Mod Configs Reset
 Some mods may require their settings(mod configs) to be reset.  
