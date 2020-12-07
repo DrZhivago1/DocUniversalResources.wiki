@@ -5,6 +5,9 @@ This mod will remove defNames from supported mods. What does this mean for a use
 * Use with caution on old saves
 * Load last
 
+## Item Colors
+Some item colors may not match compared to their resource. This is a compromise for having one resource usable between many mods. Not all mods choose to use the same color scheme.
+
 ## Mod Configs Reset
 Some mods may require their settings(mod configs) to be reset.  
 Config folder location: `%appdata%\..\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Config`  
