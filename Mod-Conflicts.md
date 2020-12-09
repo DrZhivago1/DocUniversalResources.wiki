@@ -1,6 +1,3 @@
-## Item Colors
-Some item colors may not match compared to their resource. This is a compromise for having one resource usable between many mods. Not all mods choose to use the same color scheme.
-  
 ## Missing Resources
 This mod will remove defNames from supported mods. What does this mean for a user? It means certain modded items that you had previously will be deleted. This is not an issue in new games, but it can hurt on-going games. I would expect that you simply get some errors logged and resources disappearing upon loading an old save with this mod. However it is still suggested you:
 
