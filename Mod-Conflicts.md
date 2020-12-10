@@ -3,8 +3,7 @@
 * **[K]Extra Stone(w/ Cupro's Textures)**  
 > Failed to find Verse.ThingDef named Obsidian. There are 1427 defs of this type loaded.  
 > Failed to find Verse.ThingDef named ChunkObsidian. There are 1427 defs of this type loaded.  
-
-Harmless. This is due to stone types referenced in the Assembly.  
+     Harmless. This is due to stone types referenced in the Assembly.  
 
 ## Missing Resources
 This mod will remove defNames from supported mods. What does this mean for a user? It means certain modded items that you had previously will be deleted. This is not an issue in new games, but it can hurt on-going games. I would expect that you simply get some errors logged and resources disappearing upon loading an old save with this mod. However it is still suggested you:
