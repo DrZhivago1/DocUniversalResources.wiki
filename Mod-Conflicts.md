@@ -1,4 +1,4 @@
-## Mod Errors on Game Load
+## Errors on Game Load with Mods
 * **[K]Extra Stone**  
 * **[K]Extra Stone(w/ Cupro's Textures)**  
 `Failed to find Verse.ThingDef named Obsidian. There are 1427 defs of this type loaded.`  
