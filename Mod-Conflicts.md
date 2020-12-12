@@ -1,7 +1,7 @@
 ## Errors on Game Load with Mods
 * **[K]Extra Stone**  
 * **[K]Extra Stone(w/ Cupro's Textures)**  
-Harmless. This is due to stone types referenced in the Assembly.   
+This is due to stone types referenced in the Assembly. This also causes the mod settings to break.  
 > Failed to find Verse.ThingDef named Obsidian. There are 1427 defs of this type loaded.  
 > Failed to find Verse.ThingDef named ChunkObsidian. There are 1427 defs of this type loaded.  
 
