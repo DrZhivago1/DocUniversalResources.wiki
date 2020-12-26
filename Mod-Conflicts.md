@@ -1,6 +1,3 @@
-## Vanilla Dropdown Bug
-Vanilla RimWorld does not properly account for dropdowns. This may lead to some items improperly displayed on a game load, as the dropdown has not yet been selected. Select the dropdown and things will be normalized.
-
 ## Errors on Game Load with Mods
 * **[K]Extra Stone**  
 * **[K]Extra Stone(w/ Cupro's Textures)**  
