@@ -6,11 +6,7 @@ This is due to stone types referenced in the Assembly. This also causes the mod 
 > Failed to find Verse.ThingDef named ChunkObsidian. There are 1427 defs of this type loaded.  
 
 ## Missing Resources
-This mod will remove defNames from supported mods. What does this mean for a user? It means certain modded items that you had previously will be deleted. This is not an issue in new games, but it can hurt on-going games. I would expect that you simply get some errors logged and resources disappearing upon loading an old save with this mod. However it is still suggested you:
-
-* Make a backup save 
-* Use with caution on old saves
-* Load last
+The only known breaking point for resource replacements in DUR are in previously generated Stone_Ores and Deep Scanner ores that have been replaced. This is not an issue in new games, but it can potentially break on-going games.
   
 ## Mod Configs Reset
 Some mods may require their settings(mod configs) to be reset.  
