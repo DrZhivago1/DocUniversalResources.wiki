@@ -1,7 +1,7 @@
 * [Home](https://github.com/DrZhivago1/DocUniversalResources/wiki)
   * [Supported Mods](https://github.com/DrZhivago1/DocUniversalResources/wiki/Supported-Mods)
   * [Save Compatibility](https://github.com/DrZhivago1/DocUniversalResources/wiki/Save-Compatibility)
-  * [Mod Conflicts](https://github.com/DrZhivago1/DocUniversalResources/wiki/Save-Compatibility)
+  * [Mod Conflicts](https://github.com/DrZhivago1/DocUniversalResources/wiki/Mod-Conflicts)
 * [Changelog](https://github.com/DrZhivago1/DocUniversalResources/wiki/Changelog)
 * [Credits](https://github.com/DrZhivago1/DocUniversalResources/wiki/Credits)
   * [Contribution](https://github.com/DrZhivago1/DocUniversalResources/wiki/Looking-to-Contribute%3F)
