@@ -114,50 +114,89 @@
 * Stone_Block
 
 [Metals+](https://steamcommunity.com/sharedfiles/filedetails/?id=1554804570) Kyrrisayo.MetalsPlus
+
 [Misc. Bees'n'Honey](https://steamcommunity.com/sharedfiles/filedetails/?id=766264659) Haplo.Miscellaneous.BeesNHoney
+
 [Primitive Workbenches](https://steamcommunity.com/sharedfiles/filedetails/?id=2327252470) PrimitiveProduction.velcroboy333
+
 [Project RimFactory - Materials](https://github.com/zymex22/Project-RimFactory-Revived-Materials) PRF.Materials
-[Real World Food 2 (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2256552171) Mlie.RealWorldFood2
+
 [Real World Food 2 (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2256552171) mlie.realworldfood2
+
 [ResourcePackCore](https://steamcommunity.com/sharedfiles/filedetails/?id=1543671683) rimworldsoudanzyo.resourcepackcore
+
 [RimBees](https://steamcommunity.com/sharedfiles/filedetails/?id=1558161673) sarg.rimbees
+
 [RimBound](https://steamcommunity.com/sharedfiles/filedetails/?id=1885981698) KBraid.Rimbound
+
 [RimForge](https://steamcommunity.com/sharedfiles/filedetails/?id=2505778174) co.uk.epicguru.rimforge
+
 [RimPlas (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2194993727) Mlie.RimPlas
-[RimSeasoning](https://steamcommunity.com/sharedfiles/filedetails/?id=2212032458) tikubonn.RimSeasoning
+
 [RimSeasoning](https://steamcommunity.com/sharedfiles/filedetails/?id=2212032458) tikubonn.rimseasoning
+
 [RimVali: Far From Avalon](https://steamcommunity.com/sharedfiles/filedetails/?id=2180380125) nezitheavali.rimvali
+
 [Rimefeller](https://steamcommunity.com/sharedfiles/filedetails/?id=1321849735) Dubwise.Rimefeller
+
 [Rimhammer - The End Times](https://steamcommunity.com/sharedfiles/filedetails/?id=2007275942) sickboywi.theendtimes.theendtimes
+
 [Rimworld Farming](https://steamcommunity.com/sharedfiles/filedetails/?id=1718638765) Storm.RimworldFarming
+
 [SeedsPlease](https://steamcommunity.com/sharedfiles/filedetails/?id=935732834) notfood.seedsplease
+
 [Simple Chains: Steel](https://steamcommunity.com/sharedfiles/filedetails/?id=1702668415) Owlchemist.SimpleChains.Steel
+
 [Simple Concrete](https://steamcommunity.com/sharedfiles/filedetails/?id=1543086254) dninemfive.simpleconcrete
+
 [Simple Mining Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=2000091253) Yuno.SimpleOresTest
-[Simple Mining Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=2000091253) Yuno.SimpleOresTest
-[Simple Mining Extension](https://steamcommunity.com/workshop/filedetails/?id=2000091253) Yuno.SimpleOresTest
+
 [Smokeleaf Industry Reborn](https://steamcommunity.com/sharedfiles/filedetails/?id=2018570327) Ogliss.bishop.SmokeleafIndustryReborn
+
 [Survivalist's Additions](https://steamcommunity.com/sharedfiles/filedetails/?id=1550854139) Mantrasong.SurvAdd.1
+
 [Tungsten](https://steamcommunity.com/sharedfiles/filedetails/?id=2296030323) Hol.Tungsten
+
 [UN-Colony (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2019774245) Mlie.UNColony
+
 [Un-Colony 1.2](https://steamcommunity.com/sharedfiles/filedetails/?id=2443851003) sadjuuk.uncolony
+
 [VGP Garden Fabrics](https://steamcommunity.com/sharedfiles/filedetails/?id=2007062162) dismarzero.VGP.VGPGardenFabrics
+
 [VGP Garden Gourmet](https://steamcommunity.com/sharedfiles/filedetails/?id=2007062982) dismarzero.VGP.VGPGardenGourmet
+
 [VGP Garden Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=2007063961) dismarzero.VGP.VGPGardenTools
+
 [VGP More Veggies](https://steamcommunity.com/sharedfiles/filedetails/?id=2007063278) dismarzero.VGP.VGPMoreVeggies
+
 [VGP Vegetable Garden](https://steamcommunity.com/sharedfiles/filedetails/?id=2007061826) dismarzero.VGP.VGPVegetableGarden
+
 [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) VanillaExpanded.VCookE
+
 [Vanilla Factions Expanded - Medieval](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450) OskarPotocki.VanillaFactionsExpanded.MedievalModule
+
 [Vanilla Factions Expanded - Vikings](https://steamcommunity.com/sharedfiles/filedetails/?id=2231295285) OskarPotocki.VFE.Vikings
+
 [Vanilla Iron and Steel](https://steamcommunity.com/sharedfiles/filedetails/?id=1883690422) neceros.vanillaironandsteel
+
 [Vanilla Plants Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522) VanillaExpanded.VPlantsE
+
 [Vanilla cooking expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) VanillaExpanded.VCookE
+
 [[1.0, 1.1] RimCuisine 2 Core](https://steamcommunity.com/workshop/filedetails/?id=1833592062) Crustypeanut.RC2.Core
+
 [[KYD] Rebalanced - Apothecary](https://steamcommunity.com/sharedfiles/filedetails/?id=2265152803) KYD.RebalancedApothecary
+
 [[K]Extra Stone(w/ Cupro's Textures)](https://steamcommunity.com/sharedfiles/filedetails/?id=1540276792) Kura.ExtraStoneCupro
+
 [[K]Extra Stone](https://steamcommunity.com/sharedfiles/filedetails/?id=852103845) Kura.ExtraStone
+
 [[RF] Concrete (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2012397587) Mlie.Concrete
+
 [[Ry]Rimcraft Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=1733633429) Ryflamer.Rimcraft.Metals
+
 [[SYR] Blueberries](https://steamcommunity.com/sharedfiles/filedetails/?id=1488100231) syrchalis.blueberries
+
 [[WD] Simple Coal](https://steamcommunity.com/sharedfiles/filedetails/?id=1619943968) Wemd.SimpleCoal
+
 [[WD] Simple Concrete](https://steamcommunity.com/sharedfiles/filedetails/?id=1573465547) Wemd.SimpleConcrete
