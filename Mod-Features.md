@@ -1,33 +1,33 @@
 *******
 # Supported Mods in RimWorld 1.3
 *******
-[Advanced Cultivation](https://steamcommunity.com/sharedfiles/filedetails/?id=1500420126) Gasch.AdvancedCultivation
+[Advanced Cultivation](https://steamcommunity.com/sharedfiles/filedetails/?id=1500420126) Gasch.AdvancedCultivation  
 > Earthy
-[Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677) sarg.alphabiomes
+[Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677) sarg.alphabiomes  
 > Stone_Block
-[Ancient Rim - Core (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2458180650) mlie.ancientrimcore
+[Ancient Rim - Core (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2458180650) mlie.ancientrimcore  
 > Metal_Ingot
 > Stone_Ore
-[Apothecary (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195469123) Mlie.Apothecary
+[Apothecary (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195469123) Mlie.Apothecary  
 > Earthy
-[Carbon](https://steamcommunity.com/sharedfiles/filedetails/?id=1376609823) Oblitus.Carbon
+[Carbon](https://steamcommunity.com/sharedfiles/filedetails/?id=1376609823) Oblitus.Carbon  
 > Gemstone
-[Ceramics](https://steamcommunity.com/sharedfiles/filedetails/?id=1833163132) n7huntsman.ceramics
+[Ceramics](https://steamcommunity.com/sharedfiles/filedetails/?id=1833163132) n7huntsman.ceramics  
 > Earthy
 > Stone_Block
 > Stone_Ore
-[Clockwork And Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1736127702) chance2000w.clockworkandsteam
+[Clockwork And Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1736127702) chance2000w.clockworkandsteam  
 > Earthy
 > Gemstone
 > Metal_Ingot
 > Stone_Ore
-[Coal Expanded (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2560551007) mlie.coalexpanded
+[Coal Expanded (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2560551007) mlie.coalexpanded  
 > Earthy
 > Stone_Ore
-[Coal Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1874344070) neceros.coalexpanded
+[Coal Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1874344070) neceros.coalexpanded  
 > Earthy
 > Stone_Ore
-[Concrete for Fertile Fields](https://steamcommunity.com/sharedfiles/filedetails/?id=2035462091) malkav73.concrete
+[Concrete for Fertile Fields](https://steamcommunity.com/sharedfiles/filedetails/?id=2035462091) malkav73.concrete  
 > Earthy
 > Stone_Block
 [Cupro's Alloys (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2019702358) Mlie.CuprosAlloys
