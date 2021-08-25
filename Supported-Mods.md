@@ -1,5 +1,5 @@
 ### [Advanced Cultivation](https://steamcommunity.com/sharedfiles/filedetails/?id=1500420126) Gasch.AdvancedCultivation
-* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_  
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677) sarg.alphabiomes
 * Stone_Block  
@@ -9,32 +9,32 @@
 * Stone_Ore
 
 ### [Apothecary (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195469123) Mlie.Apothecary
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [Carbon](https://steamcommunity.com/sharedfiles/filedetails/?id=1376609823) Oblitus.Carbon
 * Gemstone
 
 ### [Ceramics](https://steamcommunity.com/sharedfiles/filedetails/?id=1833163132) n7huntsman.ceramics
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Block
 * Stone_Ore
 
 ### [Clockwork And Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1736127702) chance2000w.clockworkandsteam
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Gemstone
 * Metal_Ingot
 * Stone_Ore
 
 ### [Coal Expanded (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2560551007) mlie.coalexpanded
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Ore
 
 ### [Coal Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1874344070) neceros.coalexpanded
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Ore
 
 ### [Concrete for Fertile Fields](https://steamcommunity.com/sharedfiles/filedetails/?id=2035462091) malkav73.concrete
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Block
 
 ### [Cupro's Alloys (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2019702358) Mlie.CuprosAlloys
@@ -48,7 +48,7 @@
 * Synthetic
 
 ### [Expanded Materials - Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=2259837114) Argon.VMEu
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Metal_Ingot
 * Stone_Block
 * Stone_Ore
@@ -61,7 +61,7 @@
 * Stone_Ore
 
 ### [Fertile Fields [1.1]](https://steamcommunity.com/sharedfiles/filedetails/?id=2012735237) jamaicancastle.RF.fertilefields
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Block
 
 ### [Gems (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2017517600) Mlie.Gems
@@ -95,14 +95,14 @@
 * Metal_Ingot
 
 ### [Materials+](https://steamcommunity.com/sharedfiles/filedetails/?id=1541903513) Atlas.MaterialsPlus.AT
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Block
 * Stone_Ore
 * Synthetic
 
 ### [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2553700067) dankpyon.medieval.overhaul
 * Condiment
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Fruit/Veggie
 * Metal_Ingot
 * Metal_Ore
@@ -110,7 +110,7 @@
 * Synthetic
 
 ### [Medieval Times Unofficial Update](https://steamcommunity.com/sharedfiles/filedetails/?id=2018388116) vindar.medievaltimes
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Block
 
 ### [Metals+](https://steamcommunity.com/sharedfiles/filedetails/?id=1554804570) Kyrrisayo.MetalsPlus
@@ -121,10 +121,10 @@
 * Condiment
 
 ### [Primitive Workbenches](https://steamcommunity.com/sharedfiles/filedetails/?id=2327252470) PrimitiveProduction.velcroboy333
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [Project RimFactory - Materials](https://github.com/zymex22/Project-RimFactory-Revived-Materials) PRF.Materials
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Gemstone
 * Metal_Ingot
 * Stone_Block
@@ -132,17 +132,17 @@
 * Synthetic
 
 ### [Real World Food 2 (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2256552171) mlie.realworldfood2
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Ore
 
 ### [ResourcePackCore](https://steamcommunity.com/sharedfiles/filedetails/?id=1543671683) rimworldsoudanzyo.resourcepackcore
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [RimBees](https://steamcommunity.com/sharedfiles/filedetails/?id=1558161673) sarg.rimbees
 * Condiment
 
 ### [RimBound](https://steamcommunity.com/sharedfiles/filedetails/?id=1885981698) KBraid.Rimbound
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Metal_Ingot
 * Metal_Ore
 * Stone_Ore
@@ -156,74 +156,123 @@
 * Synthetic
 
 ### [RimSeasoning](https://steamcommunity.com/sharedfiles/filedetails/?id=2212032458) tikubonn.rimseasoning
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Stone_Ore
 
 ### [RimVali: Far From Avalon](https://steamcommunity.com/sharedfiles/filedetails/?id=2180380125) nezitheavali.rimvali
 * Metal_Ingot
 
 ### [Rimefeller](https://steamcommunity.com/sharedfiles/filedetails/?id=1321849735) Dubwise.Rimefeller
-* Earthy
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 * Synthetic
 
 ### [Rimhammer - The End Times](https://steamcommunity.com/sharedfiles/filedetails/?id=2007275942) sickboywi.theendtimes.theendtimes
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
+* Stone_Ore
 
 ### [Rimworld Farming](https://steamcommunity.com/sharedfiles/filedetails/?id=1718638765) Storm.RimworldFarming
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [SeedsPlease](https://steamcommunity.com/sharedfiles/filedetails/?id=935732834) notfood.seedsplease
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
+* Fruit/Veggie
 
 ### [Simple Chains: Steel](https://steamcommunity.com/sharedfiles/filedetails/?id=1702668415) Owlchemist.SimpleChains.Steel
+* Metal_Ingot
+* Stone_Ore
 
 ### [Simple Concrete](https://steamcommunity.com/sharedfiles/filedetails/?id=1543086254) dninemfive.simpleconcrete
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
+* Stone_Block
 
 ### [Simple Mining Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=2000091253) Yuno.SimpleOresTest
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
+* Metal_Ore
+* Stone_Ore
 
 ### [Smokeleaf Industry Reborn](https://steamcommunity.com/sharedfiles/filedetails/?id=2018570327) Ogliss.bishop.SmokeleafIndustryReborn
+* Condiment
 
 ### [Survivalist's Additions](https://steamcommunity.com/sharedfiles/filedetails/?id=1550854139) Mantrasong.SurvAdd.1
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [Tungsten](https://steamcommunity.com/sharedfiles/filedetails/?id=2296030323) Hol.Tungsten
+* Metal_Ingot
+* Stone_Ore
 
 ### [UN-Colony (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2019774245) Mlie.UNColony
+* Stone_Block
+* Synthetic
 
 ### [Un-Colony 1.2](https://steamcommunity.com/sharedfiles/filedetails/?id=2443851003) sadjuuk.uncolony
+* Stone_Block
+* Synthetic
 
 ### [VGP Garden Fabrics](https://steamcommunity.com/sharedfiles/filedetails/?id=2007062162) dismarzero.VGP.VGPGardenFabrics
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [VGP Garden Gourmet](https://steamcommunity.com/sharedfiles/filedetails/?id=2007062982) dismarzero.VGP.VGPGardenGourmet
+* Condiment
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
+* Fruit/Veggie
 
 ### [VGP Garden Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=2007063961) dismarzero.VGP.VGPGardenTools
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [VGP More Veggies](https://steamcommunity.com/sharedfiles/filedetails/?id=2007063278) dismarzero.VGP.VGPMoreVeggies
+* Fruit/Veggie
 
 ### [VGP Vegetable Garden](https://steamcommunity.com/sharedfiles/filedetails/?id=2007061826) dismarzero.VGP.VGPVegetableGarden
+* Condiment
+* Fruit/Veggie
 
 ### [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) VanillaExpanded.VCookE
+* Condiment
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [Vanilla Factions Expanded - Medieval](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450) OskarPotocki.VanillaFactionsExpanded.MedievalModule
+* Fruit/Veggie
 
 ### [Vanilla Factions Expanded - Vikings](https://steamcommunity.com/sharedfiles/filedetails/?id=2231295285) OskarPotocki.VFE.Vikings
+* Condiment
 
 ### [Vanilla Iron and Steel](https://steamcommunity.com/sharedfiles/filedetails/?id=1883690422) neceros.vanillaironandsteel
+* Metal_Ingot
+* Stone_Ore
 
 ### [Vanilla Plants Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522) VanillaExpanded.VPlantsE
+* Fruit/Veggie
 
-### [Vanilla cooking expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) VanillaExpanded.VCookE
+### [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) VanillaExpanded.VCookE
+* Condiment
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [[1.0, 1.1] RimCuisine 2 Core](https://steamcommunity.com/workshop/filedetails/?id=1833592062) Crustypeanut.RC2.Core
+* Fruit/Veggie
 
 ### [[KYD] Rebalanced - Apothecary](https://steamcommunity.com/sharedfiles/filedetails/?id=2265152803) KYD.RebalancedApothecary
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
 
 ### [[K]Extra Stone(w/ Cupro's Textures)](https://steamcommunity.com/sharedfiles/filedetails/?id=1540276792) Kura.ExtraStoneCupro
+* Stone_Block
 
 ### [[K]Extra Stone](https://steamcommunity.com/sharedfiles/filedetails/?id=852103845) Kura.ExtraStone
+* Stone_Block
 
 ### [[RF] Concrete (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2012397587) Mlie.Concrete
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
+* Stone_Block
 
 ### [[Ry]Rimcraft Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=1733633429) Ryflamer.Rimcraft.Metals
+* Metal_Ingot
+* Stone_Ore
 
 ### [[SYR] Blueberries](https://steamcommunity.com/sharedfiles/filedetails/?id=1488100231) syrchalis.blueberries
+* Fruit/Veggie
 
 ### [[WD] Simple Coal](https://steamcommunity.com/sharedfiles/filedetails/?id=1619943968) Wemd.SimpleCoal
+* _[Earthy](https://github.com/DrZhivago1/DocUniversalResources/issues/4)_
+* Stone_Ore
 
 ### [[WD] Simple Concrete](https://steamcommunity.com/sharedfiles/filedetails/?id=1573465547) Wemd.SimpleConcrete
+* Stone_Block
