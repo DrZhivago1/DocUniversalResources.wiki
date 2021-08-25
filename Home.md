@@ -7,3 +7,4 @@ The goal of this change is to supply mod makers/users an enhanced game-play expe
 If you had multiple rubies, now there is 1 type.  
 If any mod author allows one type of supported ruby to be used in their mod, they get patched into the entire database of supported gem mods.  
 Mod author no longer needs to patch for every ruby type.  
+Textures are overwritten in a top->bottom fashion. Meaning that if a supported mod is lower in a list it has texture priority.
