@@ -124,16 +124,16 @@
 * Earthy
 
 [Project RimFactory - Materials](https://github.com/zymex22/Project-RimFactory-Revived-Materials) PRF.Materials
-Earthy
-Gemstone
-Metal_Ingot
-Stone_Block
-Stone_Ore
-Synthetic
+* Earthy
+* Gemstone
+* Metal_Ingot
+* Stone_Block
+* Stone_Ore
+* Synthetic
 
 [Real World Food 2 (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2256552171) mlie.realworldfood2
-Earthy
-Stone_Ore
+* Earthy
+* Stone_Ore
 
 [ResourcePackCore](https://steamcommunity.com/sharedfiles/filedetails/?id=1543671683) rimworldsoudanzyo.resourcepackcore
 
