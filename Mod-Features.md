@@ -41,80 +41,80 @@
 * Stone_Block
 
 [Cupro's Alloys (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2019702358) Mlie.CuprosAlloys
-Metal_Ingot
-Stone_Ore
+* Metal_Ingot
+* Stone_Ore
 
 [Dubs Skylights Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2016959026) BJR1984.DubsSkylights.addon
-Synthetic
+* Synthetic
 
 [Dubs Skylights](https://steamcommunity.com/sharedfiles/filedetails/?id=833899765) Dubwise.DubsSkylights
-Synthetic
+* Synthetic
 
 [Expanded Materials - Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=2259837114) Argon.VMEu
-Earthy
-Metal_Ingot
-Stone_Block
-Stone_Ore
+* Earthy
+* Metal_Ingot
+* Stone_Block
+* Stone_Ore
 
 [Expanded Materials - Plastics](https://steamcommunity.com/sharedfiles/filedetails/?id=2465263608) argon.vmeup
-Synthetic
+* Synthetic
 
 [Fantasy Metals Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=2173422423) mercurydoll.fantasymetals
-Metal_Ingot
-Stone_Ore
+* Metal_Ingot
+* Stone_Ore
 
 [Fertile Fields [1.1]](https://steamcommunity.com/sharedfiles/filedetails/?id=2012735237) jamaicancastle.RF.fertilefields
-Earthy
-Stone_Block
+* Earthy
+* Stone_Block
 
 [Gems (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2017517600) Mlie.Gems
-Gemstone
-Stone_Ore
+* Gemstone
+* Stone_Ore
 
 [Gemstones](https://steamcommunity.com/sharedfiles/filedetails/?id=2000801414) zylle.Gemstones
-Gemstone
-Stone_Ore
+* Gemstone
+* Stone_Ore
 
 [Glass+Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=826153738) NanoCE.GlassLights
-Synthetic
+* Synthetic
 
 [Industrialisation](https://steamcommunity.com/sharedfiles/filedetails/?id=1463579055) trasheddt.industrialisation
-Metal_Ingot
-Stone_Block
-Stone_Ore
+* Metal_Ingot
+* Stone_Block
+* Stone_Ore
 
 [Jewelry](https://steamcommunity.com/sharedfiles/filedetails/?id=2020964421) kikohi.jewelry
-Gemstone
-Stone_Ore
+* Gemstone
+* Stone_Ore
 
 [Just Glass](https://steamcommunity.com/sharedfiles/filedetails/?id=2045368641) NanoCE.GlassLights
-Synthetic
+* Synthetic
 
 [Kura's Extra Gems](https://steamcommunity.com/sharedfiles/filedetails/?id=1339121712) Kura.ExtraGems
-Gemstone
-Stone_Ore
+* Gemstone
+* Stone_Ore
 
 [Lord of the Rims - The Third Age (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2242416385) mlie.lordoftherimsthethirdage
-Metal_Ingot
+* Metal_Ingot
 
 [Materials+](https://steamcommunity.com/sharedfiles/filedetails/?id=1541903513) Atlas.MaterialsPlus.AT
-Earthy
-Stone_Block
-Stone_Ore
-Synthetic
+* Earthy
+* Stone_Block
+* Stone_Ore
+* Synthetic
 
 [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2553700067) dankpyon.medieval.overhaul
-Condiment
-Earthy
-Fruit/Veggie
-Metal_Ingot
-Metal_Ore
-Stone_Ore
-Synthetic
+* Condiment
+* Earthy
+* Fruit/Veggie
+* Metal_Ingot
+* Metal_Ore
+* Stone_Ore
+* Synthetic
 
 [Medieval Times Unofficial Update](https://steamcommunity.com/sharedfiles/filedetails/?id=2018388116) vindar.medievaltimes
-Earthy
-Stone_Block
+* Earthy
+* Stone_Block
 
 [Metals+](https://steamcommunity.com/sharedfiles/filedetails/?id=1554804570) Kyrrisayo.MetalsPlus
 [Misc. Bees'n'Honey](https://steamcommunity.com/sharedfiles/filedetails/?id=766264659) Haplo.Miscellaneous.BeesNHoney
