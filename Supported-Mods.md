@@ -136,20 +136,35 @@
 * Stone_Ore
 
 [ResourcePackCore](https://steamcommunity.com/sharedfiles/filedetails/?id=1543671683) rimworldsoudanzyo.resourcepackcore
+* Earthy
 
 [RimBees](https://steamcommunity.com/sharedfiles/filedetails/?id=1558161673) sarg.rimbees
+* Condiment
 
 [RimBound](https://steamcommunity.com/sharedfiles/filedetails/?id=1885981698) KBraid.Rimbound
+* Earthy
+* Metal_Ingot
+* Metal_Ore
+* Stone_Ore
 
 [RimForge](https://steamcommunity.com/sharedfiles/filedetails/?id=2505778174) co.uk.epicguru.rimforge
+* Metal_Ingot
+* Stone_Ore
+* Synthetic
 
 [RimPlas (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2194993727) Mlie.RimPlas
+* Synthetic
 
 [RimSeasoning](https://steamcommunity.com/sharedfiles/filedetails/?id=2212032458) tikubonn.rimseasoning
+* Earthy
+* Stone_Ore
 
 [RimVali: Far From Avalon](https://steamcommunity.com/sharedfiles/filedetails/?id=2180380125) nezitheavali.rimvali
+* Metal_Ingot
 
 [Rimefeller](https://steamcommunity.com/sharedfiles/filedetails/?id=1321849735) Dubwise.Rimefeller
+* Earthy
+* Synthetic
 
 [Rimhammer - The End Times](https://steamcommunity.com/sharedfiles/filedetails/?id=2007275942) sickboywi.theendtimes.theendtimes
 
