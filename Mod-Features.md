@@ -4,7 +4,7 @@
 [Advanced Cultivation](https://steamcommunity.com/sharedfiles/filedetails/?id=1500420126) Gasch.AdvancedCultivation  
 * Earthy  
 [Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677) sarg.alphabiomes  
-> Stone_Block  
+* Stone_Block  
 [Ancient Rim - Core (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2458180650) mlie.ancientrimcore  
 > Metal_Ingot
 > Stone_Ore
