@@ -1,6 +1,3 @@
-*******
-# Supported Mods in RimWorld 1.3
-*******
 [Advanced Cultivation](https://steamcommunity.com/sharedfiles/filedetails/?id=1500420126) Gasch.AdvancedCultivation  
 * Earthy  
 
