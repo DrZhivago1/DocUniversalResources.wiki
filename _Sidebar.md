@@ -4,4 +4,4 @@
   * [Mod Conflicts](https://github.com/DrZhivago1/DocUniversalResources/wiki/Mod-Conflicts)
 * [Changelog](https://github.com/DrZhivago1/DocUniversalResources/wiki/Changelog)
 * [Credits](https://github.com/DrZhivago1/DocUniversalResources/wiki/Credits)
-  * [Contribution](https://github.com/DrZhivago1/DocUniversalResources/wiki/Looking-to-Contribute%3F)
+  * [Contribution](https://github.com/DrZhivago1/DocUniversalResources/wiki/Contribution)
