@@ -114,14 +114,26 @@
 * Stone_Block
 
 [Metals+](https://steamcommunity.com/sharedfiles/filedetails/?id=1554804570) Kyrrisayo.MetalsPlus
+* Metal_Ingot
+* Stone_Ore
 
 [Misc. Bees'n'Honey](https://steamcommunity.com/sharedfiles/filedetails/?id=766264659) Haplo.Miscellaneous.BeesNHoney
+* Condiment
 
 [Primitive Workbenches](https://steamcommunity.com/sharedfiles/filedetails/?id=2327252470) PrimitiveProduction.velcroboy333
+* Earthy
 
 [Project RimFactory - Materials](https://github.com/zymex22/Project-RimFactory-Revived-Materials) PRF.Materials
+Earthy
+Gemstone
+Metal_Ingot
+Stone_Block
+Stone_Ore
+Synthetic
 
 [Real World Food 2 (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2256552171) mlie.realworldfood2
+Earthy
+Stone_Ore
 
 [ResourcePackCore](https://steamcommunity.com/sharedfiles/filedetails/?id=1543671683) rimworldsoudanzyo.resourcepackcore
 
