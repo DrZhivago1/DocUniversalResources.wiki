@@ -3,24 +3,31 @@
 *******
 [Advanced Cultivation](https://steamcommunity.com/sharedfiles/filedetails/?id=1500420126) Gasch.AdvancedCultivation  
 * Earthy  
+
 [Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677) sarg.alphabiomes  
 * Stone_Block  
+
 [Ancient Rim - Core (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2458180650) mlie.ancientrimcore  
-> Metal_Ingot
-> Stone_Ore
+* Metal_Ingot
+* Stone_Ore
+
 [Apothecary (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195469123) Mlie.Apothecary  
-> Earthy
+* Earthy
+
 [Carbon](https://steamcommunity.com/sharedfiles/filedetails/?id=1376609823) Oblitus.Carbon  
-> Gemstone
+* Gemstone
+
 [Ceramics](https://steamcommunity.com/sharedfiles/filedetails/?id=1833163132) n7huntsman.ceramics  
-> Earthy
-> Stone_Block
-> Stone_Ore
+* Earthy
+* Stone_Block
+* Stone_Ore
+
 [Clockwork And Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1736127702) chance2000w.clockworkandsteam  
-> Earthy
-> Gemstone
-> Metal_Ingot
-> Stone_Ore
+* Earthy
+* Gemstone
+* Metal_Ingot
+* Stone_Ore
+
 [Coal Expanded (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2560551007) mlie.coalexpanded  
 > Earthy
 > Stone_Ore
