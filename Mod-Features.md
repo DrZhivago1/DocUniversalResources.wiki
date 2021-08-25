@@ -29,14 +29,17 @@
 * Stone_Ore
 
 [Coal Expanded (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2560551007) mlie.coalexpanded  
-> Earthy
-> Stone_Ore
+* Earthy
+* Stone_Ore
+
 [Coal Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1874344070) neceros.coalexpanded  
-> Earthy
-> Stone_Ore
+* Earthy
+* Stone_Ore
+
 [Concrete for Fertile Fields](https://steamcommunity.com/sharedfiles/filedetails/?id=2035462091) malkav73.concrete  
-> Earthy
-> Stone_Block
+* Earthy
+* Stone_Block
+
 [Cupro's Alloys (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2019702358) Mlie.CuprosAlloys
 [Dubs Skylights Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2016959026) BJR1984.DubsSkylights.addon
 [Dubs Skylights](https://steamcommunity.com/sharedfiles/filedetails/?id=833899765) Dubwise.DubsSkylights
